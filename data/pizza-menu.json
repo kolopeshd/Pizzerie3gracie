@@ -670,9 +670,9 @@
           "ingredients": [],
           "unavailable": true},
         {
-          "number":40,
+          "number":35,
           "name": "BRUSINKOVÁ",
-          "price": 245,
+          "price": 230,
           "desc": "Smetanový základ, sýr, šunka, mozzarella, hermelín, brusinky, oregano, česnek",
           "ingredients": [
             "creambase",
