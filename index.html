@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#171717" />
+    <meta
+      name="description"
+      content="Pizzerie Valtice – Tři Grácie: pizza podle vlastní receptury, rozvoz pizzy po Valticích zdarma a do Lednice, Mikulova a okolí. Objednávejte telefonicky."
+    />
+    <meta
+      name="keywords"
+      content="Pizzerie Valtice, Pizza Valtice, Rozvoz pizzy Valtice, Pizza Lednice, Pizza Mikulov, Rozvoz pizzy Lednice, Rozvoz pizzy Mikulov, pizza akce, pizza zdarma Valtice, rozvoz Valtice zdarma, family pizza za 40 minut"
+    />
+    <meta
+      property="og:title"
+      content="Pizzerie Tři Grácie Valtice | Pizza a rozvoz"
+    />
+    <meta
+      property="og:description"
+      content="Pizza podle vlastní receptury, rozvoz po Valticích zdarma a do Lednice, Mikulova a okolí. Objednávejte telefonicky."
+    />
+    <meta property="og:type" content="website" />
+    <title>Pizzerie Valtice | Pizza a rozvoz – Tři Grácie</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="application/ld+json" id="business-schema">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Pizzerie Tři Grácie Valtice",
+        "legalName": "Lucie Šuľáková",
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "IČO",
+          "value": "07882505"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rudé armády 355",
+          "postalCode": "691 42",
+          "addressLocality": "Valtice",
+          "addressCountry": "CZ"
+        },
+        "servesCuisine": "Pizza",
+        "telephone": "+420 773 565 127",
+        "email": "lucie.pizza@email.cz",
+        "areaServed": ["Valtice", "Lednice", "Mikulov", "Hlohovec"],
+        "sameAs": [
+          "https://www.facebook.com/pizzerie3gracie",
+          "https://www.instagram.com/pizzerietrigracie/",
+          "https://www.tiktok.com/@valticepizzatrigracie"
+        ],
+        "priceRange": "$$",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Tuesday", "Wednesday", "Thursday"],
+            "opens": "11:00",
+            "closes": "21:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Friday",
+            "opens": "11:00",
+            "closes": "22:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "14:00",
+            "closes": "21:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Sunday",
+            "opens": "11:00",
+            "closes": "21:00"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="wrap">
+        <div class="top-note">
+          <b>Rodinná pizzerie ve Valticích</b>
+          <span>· Pizza podle vlastní receptury</span>
+        </div>
+        <div class="top-social">
+          <span>Poctivě připraveno. S chutí doručeno.</span>
+        </div>
+      </div>
+    </div>
+    <header class="header">
+      <nav class="nav wrap" aria-label="Hlavní navigace">
+        <a class="brand" href="#domu" aria-label="Pizzerie Tři Grácie – úvod"
+          ><img
+            class="brand-mark"
+            src="logo.png"
+            alt="Logo Pizzerie Tři Grácie"
+          /><span class="brand-copy"
+            ><strong>Tři Grácie</strong><small>pizzerie · Valtice</small></span
+          ></a
+        >
+        <div class="nav-links" id="navLinks">
+          <a href="#menu">Menu</a><a href="#rozvoz">Rozvoz</a
+          ><a href="#recenze">Recenze</a><a href="#o-nas">O nás</a
+          ><a href="#kontakt">Kontakt</a>
+        </div>
+        <div class="nav-actions">
+          <a class="btn btn-gold btn-small nav-delivery" href="#rozvoz"
+            >Rozvoz <span>↗</span></a
+          ><button
+            class="icon-btn mobile-toggle"
+            id="menuToggle"
+            aria-label="Otevřít navigaci"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" id="domu">
+        <div class="wrap hero-grid">
+          <div>
+            <span class="eyebrow">Valtice a okolí</span>
+            <h1>Dobrá pizza.<br /><span>Po našem.</span></h1>
+            <p class="hero-copy">
+              Pizzerie Tři Grácie ve Valticích nabízí pizzu podle vlastní
+              receptury a rozvoz ve Valticích, Lednici, Mikulově a okolí.
+              Objednávejte telefonicky.
+            </p>
+            <div class="hero-buttons">
+              <a class="btn btn-gold" href="tel:+420773565127" data-phone-link
+                >☎ <span data-phone>Zavolejte nám</span></a
+              ><a class="btn btn-dark" href="#menu"
+                >Prohlédnout menu <span>↓</span></a
+              >
+            </div>
+            <div class="hero-meta">
+              <span>⌖ Valtice</span><span>◷ Rozvoz do okolí</span
+              ><span>✦ Rodinný podnik</span>
+            </div>
+          </div>
+          <div class="hero-art" aria-label="Aktuální otevírací doba">
+            <div class="status-strip" id="opening-hours">
+              <div class="status-head">
+                <span class="status-dot" id="statusDot"></span>
+                <div>
+                  <strong id="openStatus">Načítám otevírací dobu…</strong
+                  ><small id="openDetail">Aktuální informace</small>
+                </div>
+              </div>
+              <table
+                class="hero-hours"
+                id="heroHours"
+                aria-label="Otevírací doba od pondělí do neděle"
+              ></table>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="trust-row">
+        <div class="wrap trust-grid">
+          <div class="trust-item">
+            <i>✦</i><span>Naše vlastní receptura</span>
+          </div>
+          <div class="trust-item"><i>♧</i><span>Kvalitní suroviny</span></div>
+          <div class="trust-item"><i>⌂</i><span>Rodinný podnik</span></div>
+          <div class="trust-item"><i>➜</i><span>Rozvoz po okolí</span></div>
+        </div>
+      </div>
+      <section class="section menu-section pizza-app mode-choice" id="menu">
+        <div class="wrap">
+          <div class="app-heading">
+            <span class="eyebrow">Vlastní výběr</span>
+            <h2>🍕 Pizza menu</h2>
+            <p>Vyberte, jak chcete menu zobrazit.</p>
+          </div>
+          <div
+            class="pizza-mode-chooser"
+            id="pizzaModeChooser"
+            aria-label="Výběr zobrazení menu"
+          >
+            <h3>Co chcete zobrazit?</h3>
+            <p>Zvolte zobrazení vhodné pro vaši návštěvu.</p>
+            <div class="pizza-mode-options">
+              <button
+                class="pizza-mode-card"
+                type="button"
+                data-menu-mode="simple"
+              >
+                <span class="pizza-mode-icon">☰</span
+                ><strong>Jednoduché menu</strong
+                ><span>Přehledný seznam pizz s cenami a složením.</span>
+              </button>
+              <button
+                class="pizza-mode-card"
+                type="button"
+                data-menu-mode="interactive"
+              >
+                <span class="pizza-mode-icon">🧮</span
+                ><strong>Interaktivní menu – kalkulačka</strong
+                ><span class="pizza-mode-warning" role="note"
+                  >⚠ Interaktivní menu je pouze kalkulačka. Slouží k úpravě
+                  složení a orientačnímu výpočtu ceny. Objednávku přes web nelze
+                  odeslat — objednávejte telefonicky.</span
+                >
+              </button>
+            </div>
+          </div>
+          <div class="pizza-search-row">
+            <label class="searchbox pizza-search"
+              ><span>🔍</span
+              ><input
+                id="menuSearch"
+                type="search"
+                placeholder="Hledat pizzu podle názvu, suroviny nebo ceny..."
+                aria-label="Hledat pizzu podle názvu, suroviny nebo ceny" /></label
+            ><button
+              class="menu-view-btn"
+              id="menuViewToggle"
+              type="button"
+              aria-pressed="false"
+              title="Změnit způsob zobrazení menu"
+            >
+              Změnit zobrazení</button
+            ><button
+              class="allergen-btn"
+              id="allergenOpen"
+              type="button"
+              aria-haspopup="dialog"
+              aria-controls="allergenBackdrop"
+            >
+              Seznam alergenů
+            </button>
+          </div>
+          <div class="pizza-search-hint">
+            Vyhledávejte např. <b>šunka</b>, <b>Margarita</b>,
+            <b>200 Kč</b> nebo <b>150–220</b>.
+          </div>
+          <div
+            class="allergen-backdrop"
+            id="allergenBackdrop"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="allergenTitle"
+          >
+            <div class="allergen-modal">
+              <div class="allergen-modal-head">
+                <h3 id="allergenTitle">Seznam alergenů v našich pizzách</h3>
+                <button
+                  class="allergen-modal-close"
+                  id="allergenClose"
+                  type="button"
+                  aria-label="Zavřít seznam alergenů"
+                >
+                  ×
+                </button>
+              </div>
+              <p class="delivery-note" style="margin: 0 0 14px">
+                Níže jsou alergeny obsažené v recepturách pizz a dostupných
+                ingrediencí. U bezlepkové a dalších upravených variant
+                nepoužíváme žádnou alternativu v databázi menu.
+              </p>
+              <ol class="allergen-list">
+                <li>
+                  <b>1</b> <strong>Obiloviny obsahující lepek</strong> – pizza
+                  těsto
+                </li>
+                <li>
+                  <b>3</b> <strong>Vejce</strong> – vejce na pizze, Rustikana,
+                  vajíčková a jiné pizzy s vejcem
+                </li>
+                <li><b>4</b> <strong>Ryby</strong> – tuňák</li>
+                <li>
+                  <b>7</b> <strong>Mléko</strong> – Eidam, Niva, mozzarella,
+                  Hermelín, smetana, Ementál, Gouda, Parmezán, korbáčky, uzený a
+                  tvarůžky
+                </li>
+                <li>
+                  <b>6</b> <strong>Sója</strong> – veganský sýr a případné další
+                  rostlinné alternativy; podrobnosti ověřte při objednávce
+                </li>
+              </ol>
+              <p class="delivery-note" style="margin: 14px 0 0">
+                Informace o alergenech a stopách alergenů si prosíme ověřte
+                telefonicky před objednávkou. Při přípravě různých pizz nelze
+                plně vyloučit přenos stop alergenů.
+              </p>
+            </div>
+          </div>
+          <div class="pizza-list-panel" id="pizzaListPanel">
+            <div class="pizza-cards" id="pizza-list" aria-live="polite"></div>
+            <div
+              class="pizza-editor"
+              id="pizza-editor"
+              role="dialog"
+              aria-modal="true"
+              aria-label="Úprava pizzy"
+              hidden
+            ></div>
+            <aside
+              class="pizza-cart"
+              id="pizza-cart"
+              aria-label="Vaše objednávka"
+            ></aside>
+          </div>
+        </div>
+      </section>
+      <section class="section delivery-compact" id="rozvoz">
+        <div class="wrap delivery-grid">
+          <div class="delivery-copy">
+            <span class="eyebrow">Až k vašim dveřím</span>
+            <h2>Pizza pohodlně u vás doma</h2>
+            <p class="section-intro">
+              Rozvoz pizzy po Valticích je zdarma; do Lednice, Mikulova a
+              okolních obcí rozvážíme podle uvedených podmínek. Objednejte si
+              telefonicky a cenu i přibližný čas doručení vám potvrdíme.
+            </p>
+            <div class="delivery-points">
+              <div class="point">
+                <span class="point-icon">☎</span>
+                <div>
+                  <b>Rychlé objednání</b>
+                  <p>Zavolejte nám a domluvíme podrobnosti.</p>
+                </div>
+              </div>
+              <div class="point">
+                <span class="point-icon">⌖</span>
+                <div>
+                  <b>Rozvozové oblasti</b>
+                  <p>Pokud svou obec nevidíte, zeptejte se nás.</p>
+                </div>
+              </div>
+            </div>
+            <a
+              class="btn btn-gold"
+              style="margin-top: 17px"
+              href="tel:+420773565127"
+              data-phone-link
+              >☎ Zavolat a objednat</a
+            >
+          </div>
+          <div class="delivery-card">
+            <span class="eyebrow">Kde rozvážíme</span>
+            <h2>V okolí Valtic</h2>
+            <p>
+              Do těchto míst běžně zajišťujeme rozvoz. Podmínky se mohou lišit
+              podle vzdálenosti a vytíženosti.
+            </p>
+            <div class="areas" id="deliveryAreas"></div>
+            <small style="color: #c6c2b8"
+              >Aktuální možnosti a případný poplatek ověřte telefonicky.</small
+            >
+          </div>
+        </div>
+      </section>
+      <section class="section reviews" id="recenze">
+        <div class="wrap">
+          <span class="eyebrow">Zkušenosti hostů</span>
+          <h2>Co říkají naši zákazníci</h2>
+          <p class="section-intro">
+            Záleží nám na každé návštěvě i objednávce. Vaše zpětná vazba nám
+            pomáhá být ještě lepší.
+          </p>
+          <div
+            class="review-carousel"
+            id="reviewCarousel"
+            role="region"
+            aria-label="Prezentace zákaznických recenzí"
+            aria-roledescription="prezentace"
+          >
+            <button
+              class="review-arrow"
+              id="reviewPrevious"
+              type="button"
+              aria-label="Předchozí recenze"
+            >
+              ‹
+            </button>
+            <div class="review-viewport">
+              <div class="review-grid" id="reviewGrid"></div>
+            </div>
+            <button
+              class="review-arrow"
+              id="reviewNext"
+              type="button"
+              aria-label="Další recenze"
+            >
+              ›
+            </button>
+            <div class="review-controls" id="reviewControls">
+              <div class="review-dots" id="reviewDots"></div>
+              <span class="review-counter" id="reviewCounter"></span>
+              <button
+                class="review-pause"
+                id="reviewPause"
+                type="button"
+                aria-pressed="false"
+              >
+                Pozastavit
+              </button>
+            </div>
+            <span
+              class="review-announcement"
+              id="reviewAnnouncement"
+              aria-live="polite"
+              aria-atomic="true"
+            ></span>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="o-nas">
+        <div class="wrap about-grid">
+          <div class="about-art">
+            <div class="seal">
+              <img src="basic logo.jpeg" alt="Logo Pizzerie Tři Grácie" />
+            </div>
+          </div>
+          <div class="about-copy">
+            <span class="eyebrow">Naše pizzerie</span>
+            <h2>Poctivá práce.<br />Vlastní cesta.</h2>
+            <p>
+              Tři Grácie jsou rodinná pizzerie ve Valticích. Na pizzu máme
+              vlastní recepturu a věříme, že dobrý výsledek začíná pečlivou
+              přípravou a kvalitními surovinami.
+            </p>
+            <p>
+              Rádi přivítáme místní i návštěvníky města. A když zrovna nemůžete
+              přijít za námi, dovezeme vám objednávku do Valtic a okolí.
+            </p>
+            <a class="btn btn-dark" href="#kontakt">Najít nás <span>↗</span></a>
+          </div>
+        </div>
+      </section>
+      <section class="section contact-section" id="kontakt">
+        <div class="wrap">
+          <span class="eyebrow">Jsme tu pro vás</span>
+          <h2>Objednejte nebo se zastavte</h2>
+          <p class="section-intro">
+            Zavolejte nám pro objednávku, rezervaci nebo ověření rozvozu a
+            otevírací doby.
+          </p>
+          <div class="contact-grid">
+            <div class="contact-card">
+              <div class="contact-row">
+                <span class="point-icon">☎</span>
+                <div>
+                  <small>Telefon</small
+                  ><a href="tel:+420773565127" data-phone-link data-phone
+                    >+420 773 565 127</a
+                  >
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="point-icon">⌖</span>
+                <div>
+                  <small>Adresa</small
+                  ><b data-address>Rudé armády 355, 691 42 Valtice</b>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="point-icon">✉</span>
+                <div>
+                  <small>Email</small>
+                  <a href="mailto:lucie.pizza@email.cz">lucie.pizza@email.cz</a>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="point-icon">◷</span>
+                <div style="flex: 1" id="opening-hours-table">
+                  <small>Otevírací doba</small>
+                  <table class="hours" id="hoursTable"></table>
+                </div>
+              </div>
+              <a
+                class="btn btn-gold"
+                href="tel:+420773565127"
+                data-phone-link
+                style="width: 100%; margin-top: 9px"
+                >☎ Zavolat do pizzerie</a
+              >
+            </div>
+            <div class="map-stage">
+              <div class="map-consent-box" id="mapConsentBox">
+                <div class="map-consent-copy">
+                  <b>Mapa pizzerie</b>
+                  <p>
+                    Mapa Google se načte až po kliknutí. Google může při načtení
+                    zpracovat technické údaje, například IP adresu.
+                  </p>
+                </div>
+                <div class="map-consent-actions">
+                  <button
+                    class="btn btn-dark btn-small"
+                    id="loadGoogleMap"
+                    type="button"
+                  >
+                    Načíst mapu Google
+                  </button>
+                  <a
+                    href="https://maps.google.com/?q=Rud%C3%A9+arm%C3%A1dy+355,+691+42+Valtice"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Otevřít polohu v Google Maps ↗</a
+                  >
+                </div>
+              </div>
+              <iframe
+                class="map-frame"
+                id="googleMap"
+                title="Mapa provozovny Pizzerie Tři Grácie ve Valticích"
+                data-src="https://maps.google.com/maps?q=Rud%C3%A9+arm%C3%A1dy+355,+691+42+Valtice&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+                hidden
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="social-section" id="social">
+        <div class="wrap">
+          <span class="eyebrow">Zůstaňme v kontaktu</span>
+          <h2>Sledujte nás na sociálních sítích</h2>
+          <div class="social-links">
+            <a
+              class="btn btn-dark"
+              href="https://www.facebook.com/pizzerie3gracie"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Facebook ↗</a
+            >
+            <a
+              class="btn btn-dark"
+              href="https://www.instagram.com/pizzerietrigracie/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Instagram ↗</a
+            >
+            <a
+              class="btn btn-dark"
+              href="https://www.tiktok.com/@valticepizzatrigracie"
+              target="_blank"
+              rel="noopener noreferrer"
+              >TikTok ↗</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap footer-row">
+        <section>
+          <h2>Pizzerie Tři Grácie Valtice</h2>
+          <p>Provozovatel: Lucie Šuľáková</p>
+          <p>IČO: 07882505</p>
+          <p>Provozovna: Rudé armády 355, 691 42 Valtice</p>
+          <p><a href="tel:+420773565127">Telefon: +420 773 565 127</a></p>
+          <p>
+            <a href="mailto:lucie.pizza@email.cz"
+              >Email: lucie.pizza@email.cz</a
+            >
+          </p>
+        </section>
+        <section>
+          <h2>Sociální sítě</h2>
+          <div class="footer-socials">
+            <a
+              href="https://www.facebook.com/pizzerie3gracie"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Facebook ↗</a
+            >
+            <a
+              href="https://www.instagram.com/pizzerietrigracie/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Instagram ↗</a
+            >
+            <a
+              href="https://www.tiktok.com/@valticepizzatrigracie"
+              target="_blank"
+              rel="noopener noreferrer"
+              >TikTok ↗</a
+            >
+          </div>
+        </section>
+        <section>
+          <h2>Informace</h2>
+          <div class="footer-links">
+            <a href="ochrana-osobnich-udaju.html">Ochrana osobních údajů</a>
+            <a href="cookies.html">Cookies</a>
+            <a href="podminky-pouzivani.html">Podmínky používání webu</a>
+            <button
+              class="btn btn-ghost btn-small"
+              id="cookieSettingsButton"
+              type="button"
+            >
+              Nastavení cookies
+            </button>
+          </div>
+        </section>
+      </div>
+      <div class="wrap footer-bottom">
+        <span>© <span id="year"></span> Pizzerie Tři Grácie Valtice</span>
+        <span>Vlastní receptura, rodinná péče.</span>
+      </div>
+    </footer>
+    <nav class="mobile-quickbar" aria-label="Rychlé odkazy">
+      <a href="tel:+420773565127" aria-label="Zavolat na +420 773 565 127">
+        <span class="quick-phone">☎ +420 773 565 127</span>Volat
+      </a>
+      <a href="#menu" aria-label="Přejít na menu"> <span>🍕</span>Menu </a>
+      <a
+        href="#opening-hours"
+        aria-label="Přejít na otevírací dobu a aktuální stav"
+      >
+        <span id="mobileOpenStatus">◷</span>Otevírací doba
+      </a>
+    </nav>
+    <aside
+      class="cookie-banner"
+      id="cookieBanner"
+      role="region"
+      aria-label="Nastavení cookies"
+      hidden
+    >
+      <h2>Vaše soukromí</h2>
+      <p>
+        Nezbytné úložiště si pamatuje vaše nastavení. Analytické a reklamní
+        cookies se zapnou pouze s vaším souhlasem. Google Analytics ani Google
+        AdSense nyní na webu nejsou aktivně nasazeny.
+        <a href="cookies.html">Více o cookies</a>
+      </p>
+      <div class="cookie-settings" id="cookieSettings" hidden>
+        <label
+          ><input type="checkbox" checked disabled /> Nezbytné technické
+          úložiště</label
+        >
+        <label
+          ><input type="checkbox" id="analyticsConsent" /> Analytické
+          cookies</label
+        >
+        <label
+          ><input type="checkbox" id="advertisingConsent" /> Reklamní
+          cookies</label
+        >
+      </div>
+      <div class="cookie-actions">
+        <button
+          class="btn btn-ghost btn-small"
+          id="cookieConfigure"
+          type="button"
+        >
+          Nastavení
+        </button>
+        <button class="btn btn-ghost btn-small" id="cookieReject" type="button">
+          Odmítnout volitelné
+        </button>
+        <button
+          class="btn btn-gold btn-small"
+          id="cookieAcceptAll"
+          type="button"
+        >
+          Přijmout vše
+        </button>
+        <button
+          class="btn btn-gold btn-small"
+          id="cookieSave"
+          type="button"
+          hidden
+        >
+          Uložit výběr
+        </button>
+      </div>
+    </aside>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
