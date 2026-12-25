@@ -538,7 +538,7 @@
         {
           "number": 23,
           "name": "PALERMO",
-          "price": 245,
+          "price": 240,
           "desc": "Rajčatový základ, sýr, salám, slanina, niva, brokolice, smetana, oregano, česnek",
           "ingredients": [
             "tomatosauce",
@@ -553,7 +553,7 @@
         {
           "number": 24,
           "name": "VAJÍČKOVÁ",
-          "price": 245,
+          "price": 240,
           "desc": "Rajčatový základ, sýr, uzený sýr, vejce, cibule, oregano, česnek",
           "ingredients": [
             "tomatosauce",
@@ -564,9 +564,9 @@
             "oregano",
             "garlic"]},
         {
-          "number": 30,
+          "number": 25,
           "name": "INSACCAT",
-          "price": 245,
+          "price": 240,
           "desc": "Rajčatový základ, sýr, slanina, parmezán, niva, salám, cibule, klobása, česnek, oregano",
           "ingredients": [
             "tomatosauce",
